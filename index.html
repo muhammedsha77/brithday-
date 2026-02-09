@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday - For You 💖</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section with Background Images -->
+    <section class="hero-section">
+        <!-- Background Images - Add her beautiful pictures here -->
+        <!-- To add images: Save them in an 'images' folder and use: url('images/photo1.jpg') -->
+        <div class="background-slideshow">
+            <div class="slide active" style="background-image: url('./images/WhatsApp\ Image\ 2026-02-09\ at\ 10.19.07\ PM\ \(1\).jpeg');"></div>
+            <div class="slide" style="background-image: url('./images/WhatsApp\ Image\ 2026-02-09\ at\ 10.19.07\ PM\ \(1\).jpeg');"></div>
+            <div class="slide" style="background-image: url('./images/WhatsApp\ Image\ 2026-02-09\ at\ 10.19.07\ PM\ \(1\).jpeg');"></div>
+            <div class="slide" style="background-image: url('./images/WhatsApp\ Image\ 2026-02-09\ at\ 10.19.07\ PM\ \(1\).jpeg');"></div>
+        </div>
+        
+        <!-- Overlay for better text readability -->
+        <div class="hero-overlay"></div>
+        
+        <!-- Romantic Quote in Center -->
+        <div class="quote-container">
+            <div class="sparkle-container"></div>
+            <h1 class="main-quote">"Hey My Shawrma"</h1>
+            <p class="quote-author">Happy Birthday to you  💖</p>
+            <div class="floating-hearts">
+                <span>💖</span>
+                <span>💕</span>
+                <span>💗</span>
+                <span>💓</span>
+                <span>💝</span>
+                <span>💞</span>
+                <span>💟</span>
+                <span>❣️</span>
+            </div>
+            <!-- Gift Button -->
+            <button class="gift-button" id="giftButton">
+                <span class="gift-icon">🎁</span>
+                <span class="gift-text">Open Your Gift</span>
+            </button>
+        </div>
+        <!-- Cursor Trail Hearts -->
+        <div class="cursor-hearts"></div>
+    </section>
+
+    <!-- Gift Opening Modal -->
+    <div class="gift-modal" id="giftModal">
+        <div class="gift-box-container">
+            <div class="gift-box" id="giftBox">
+                <div class="gift-lid"></div>
+                <div class="gift-ribbon ribbon-1"></div>
+                <div class="gift-ribbon ribbon-2"></div>
+                <div class="gift-bow"></div>
+            </div>
+            <div class="gift-sparkles"></div>
+        </div>
+        <div class="gift-question" id="giftQuestion">
+            <h2 class="question-text">Can we have shawarma together? 🥙</h2>
+            <div class="question-buttons">
+                <button class="yes-button" id="yesButton">Yes! 💖</button>
+                <button class="no-button" id="noButton">Maybe Later</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simple Gallery Section -->
+    <section class="gallery-section">
+        <div class="gallery-container">
+            <!-- Add her beautiful pictures here -->
+            <!-- To add images: Save them in an 'images' folder and use: src="images/photo1.jpg" -->
+            <div class="gallery-item">
+                <img src="./images/WhatsApp Image 2026-02-09 at 10.16.22 PM (1).jpeg" alt="Beautiful You" onerror="this.style.display='none'">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/WhatsApp Image 2026-02-09 at 10.16.22 PM (2).jpeg" alt="Beautiful You" onerror="this.style.display='none'">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/WhatsApp Image 2026-02-09 at 10.16.22 PM.jpeg" alt="Beautiful You" onerror="this.style.display='none'">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/WhatsApp Image 2026-02-09 at 10.16.23 PM (1).jpeg" alt="Beautiful You" onerror="this.style.display='none'">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/WhatsApp Image 23.jpeg" alt="Beautiful You" onerror="this.style.display='none'">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/WhatsApp Image 22.jpeg" alt="Beautiful You" onerror="this.style.display='none'">
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
